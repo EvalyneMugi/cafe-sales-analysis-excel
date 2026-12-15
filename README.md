@@ -8,6 +8,8 @@ That was one of the questions I explored in this project. I started with 10,000 
 
 ![2023 Café Sales Dashboard](./cafe-dashboard.png.png)
 
+[Download the Excel dashboard](./cafe-sales-dashboard.xlsx) and open it in Excel to try the filters.
+
 ## What I found
 
 - **June** had the highest recorded monthly sales at **7,350**.
