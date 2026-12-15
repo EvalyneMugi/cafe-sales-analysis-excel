@@ -4,6 +4,10 @@ The biggest drop in monthly sales was from January to February, so I wanted to k
 
 That was one of the questions I explored in this project. I started with 10,000 café transactions, cleaned the data in Excel, and built an interactive dashboard to explore sales by month, product, and weekday.
 
+## Dashboard preview
+
+![2023 Café Sales Dashboard](./cafe-dashboard.png.png)
+
 ## What I found
 
 - **June** had the highest recorded monthly sales at **7,350**.
